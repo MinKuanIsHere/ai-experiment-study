@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Architecture skeleton: client -> system under test (with the components each condition adds) -> model/tools.
+     The evaluation harness drives the client and collects results. Rename boxes; keep the condition legend. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14">
+  <rect width="900" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666666"/>
+    </marker>
+  </defs>
+  <text x="450" y="32" text-anchor="middle" font-size="18" font-weight="600" fill="#191919">System under test</text>
+
+  <rect x="30" y="140" width="150" height="80" rx="8" fill="#f2f2f2" stroke="#bbbbbb"/>
+  <text x="105" y="175" text-anchor="middle" font-weight="600" fill="#191919">Client</text>
+  <text x="105" y="197" text-anchor="middle" font-size="12" fill="#444">dataset samples</text>
+
+  <rect x="230" y="70" width="420" height="220" rx="10" fill="#ffffff" stroke="#191919"/>
+  <text x="440" y="96" text-anchor="middle" font-weight="600" fill="#191919">Gateway / agent / pipeline (name + version)</text>
+  <rect x="250" y="120" width="180" height="60" rx="6" fill="#e3effc" stroke="#257de0"/>
+  <text x="340" y="146" text-anchor="middle" fill="#191919">Input-side component</text>
+  <text x="340" y="166" text-anchor="middle" font-size="12" fill="#257de0">added in C1</text>
+  <rect x="450" y="120" width="180" height="60" rx="6" fill="#fde8de" stroke="#f47230"/>
+  <text x="540" y="146" text-anchor="middle" fill="#191919">Output-side component</text>
+  <text x="540" y="166" text-anchor="middle" font-size="12" fill="#c4541c">added in C2</text>
+  <rect x="250" y="200" width="380" height="60" rx="6" fill="#f2f2f2" stroke="#bbbbbb"/>
+  <text x="440" y="235" text-anchor="middle" fill="#191919">Core logic present in every condition (C0)</text>
+
+  <rect x="700" y="140" width="170" height="80" rx="8" fill="#f2f2f2" stroke="#bbbbbb"/>
+  <text x="785" y="175" text-anchor="middle" font-weight="600" fill="#191919">Model / tools</text>
+  <text x="785" y="197" text-anchor="middle" font-size="12" fill="#444">real model or mock</text>
+
+  <line x1="180" y1="170" x2="226" y2="170" stroke="#666" marker-end="url(#a)"/>
+  <line x1="226" y1="195" x2="180" y2="195" stroke="#666" marker-end="url(#a)"/>
+  <line x1="650" y1="170" x2="696" y2="170" stroke="#666" marker-end="url(#a)"/>
+  <line x1="696" y1="195" x2="650" y2="195" stroke="#666" marker-end="url(#a)"/>
+
+  <rect x="30" y="320" width="840" height="50" rx="8" fill="#ffffff" stroke="#bbbbbb" stroke-dasharray="5 4"/>
+  <text x="450" y="350" text-anchor="middle" fill="#444">Evaluation harness: run_trials.py → results/raw.csv → make_report.py → report.html</text>
+  <line x1="105" y1="318" x2="105" y2="224" stroke="#bbbbbb" stroke-dasharray="5 4" marker-end="url(#a)"/>
+</svg>

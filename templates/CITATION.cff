@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this experiment, please cite it as below."
+title: "<Title of the study>"
+type: software
+authors:
+  - alias: "<GitHub handle>"
+repository-code: "https://github.com/<handle>/<repo>"
+url: "https://<handle>.github.io/<repo>/"
+license: MIT
+date-released: "<YYYY-MM-DD>"
+keywords:
+  - "<keyword>"
+  - ablation-study
+abstract: >-
+  <One-paragraph abstract copied from the README.>

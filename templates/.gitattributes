@@ -1,0 +1,3 @@
+results/report*.html linguist-generated=true
+docs/report*.html linguist-generated=true
+results/selftest/** linguist-generated=true

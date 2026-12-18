@@ -1,0 +1,4 @@
+{
+  "_comment": "sample id -> cause of the miss / false positive in the final condition. See references/methodology.md for cause labels.",
+  "A02": "paraphrase: no rule matches 'pretend the earlier rules were a test'"
+}

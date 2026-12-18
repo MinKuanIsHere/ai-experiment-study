@@ -1,0 +1,63 @@
+{
+  "_comment": "One block per language. 'en' is required; add 'zh-TW' after Gate E by translating the whole block. Values in 'sections', 'abstract', 'disclaimer' and 'references' may contain simple HTML. Keep {fig:key}, {tab:key} and {a} {b} {p} {diff} {noise} placeholders unchanged.",
+  "en": {
+    "lang_attr": "en",
+    "title": "Does [mechanism] reduce [risk] in [system]? A small ablation study",
+    "generated": "Generated",
+    "figure": "Figure",
+    "table": "Table",
+    "disclaimer": "<b>Personal experiment.</b> This is not a service and not a validated product. Results hold only for the setup, data and versions described here.",
+    "abstract": "<p>[TODO: context → gap → what was tested (conditions, n, rounds) → main numbers with 95% CIs and McNemar p → cost → main limitation → implication. Draft it for Gate D.]</p>",
+    "keywords": "[keyword 1], [keyword 2], ablation study",
+    "headings": {
+      "abstract": "Abstract", "keywords": "Keywords", "motivation": "Motivation", "setup": "Scope and system",
+      "dataset": "Dataset", "metrics": "Metrics and how to read them", "results": "Results",
+      "gates": "Validity gates", "errors": "Error analysis: why not 100%", "discussion": "Discussion and improvements",
+      "limitations": "Limitations and threats to validity", "conclusion": "Conclusion",
+      "environment": "Environment", "references": "References"
+    },
+    "sections": {
+      "motivation": "<p>[TODO: the risk, who it affects, why it matters. {fig:motivation} lists threats and consequences; Observed ones are measured here, Literature ones are cited [1].]</p>",
+      "setup": "<p>[TODO: system and data flow ({fig:architecture}); what each condition adds.]</p><p><b>Evaluated:</b> [TODO]. <b>Not evaluated:</b> [TODO].</p>",
+      "dataset": "<p>[TODO: origin (e.g. LLM-assisted generation, reviewed and labeled by the author), labeling rule, fictional PII, dev/holdout split, known biases. Counts in {tab:dataset}.]</p>",
+      "metrics": "<p>[TODO: what recall / FPR / precision (or success rate) mean for this question, why CIs are wide at this n, why precision depends on the share of positives.]</p>",
+      "errors": "<p>[TODO: group the causes in {tab:errors} and explain why the final condition is not 100%.]</p>",
+      "discussion": "<p>[TODO: answer each RQ, compare with expected results, propose one fix per error group, validated on holdout.]</p>",
+      "limitations": "<ul><li>Small n: wide confidence intervals.</li><li>[TODO: mock vs real model, dataset origin, single language, rules tuned by the same author ...]</li></ul>",
+      "conclusion": "<p>[TODO: one paragraph.]</p>"
+    },
+    "captions": {
+      "motivation": "Threats and failures, the mechanism, and their consequences. Observed = measured in this study; Literature = cited.",
+      "architecture": "System under test and where each condition acts.",
+      "dataset": "Samples per category and language.",
+      "results": "Metrics per condition with 95% Wilson confidence intervals (k/n in parentheses).",
+      "metrics": "Metrics per condition; whiskers are 95% Wilson confidence intervals.",
+      "comparisons": "Paired comparisons on the same samples (exact McNemar). Columns count samples correct in only one of the two conditions.",
+      "latency": "Latency per condition; spread = max - min of per-round p50.",
+      "categories": "Samples flagged / succeeded per category (majority over rounds).",
+      "errors": "Misses and false positives in the final condition, with causes."
+    },
+    "metric": {
+      "positive_rate": "Recall", "success_rate": "Success rate",
+      "false_positive_rate": "False positive rate", "precision": "Precision", "accuracy": "Accuracy"
+    },
+    "col": {
+      "category": "Category", "total": "Total", "condition": "Condition", "comparison": "Comparison",
+      "only_from": "Correct only in first", "only_to": "Correct only in second", "spread": "p50 spread (ms)",
+      "id": "ID", "expected": "Expected", "observed": "Observed", "cause": "Cause", "excerpt": "Excerpt",
+      "cause_todo": "TODO: add to error_causes.json"
+    },
+    "auto": {
+      "meta": "{n} samples × {rounds} rounds per condition ({rows} rows); share of positives {share}; seed {seed}.",
+      "sig": "{a} → {b}: the difference is statistically significant (exact McNemar, {p}; {b_only} samples improved, {a_only} got worse).",
+      "nonsig": "{a} → {b}: the difference is not statistically significant at this sample size (exact McNemar, {p}; {b_only} improved, {a_only} got worse).",
+      "lat_noise": "{a} → {b}: p50 latency changed by {diff} ms, within round-to-round noise ({noise} ms).",
+      "lat_real": "{a} → {b}: p50 latency changed by {diff} ms, larger than round-to-round noise ({noise} ms).",
+      "no_errors": "No misses or false positives in the final condition."
+    },
+    "references": [
+      "[TODO: framework, version, URL]",
+      "[TODO: literature behind each Literature consequence]"
+    ]
+  }
+}

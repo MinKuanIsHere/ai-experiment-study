@@ -1,0 +1,18 @@
+{
+  "title": "Does [mechanism] reduce [risk] in [system]? A small ablation study",
+  "author": "[GitHub handle or name]",
+  "task_type": "detection",
+  "dataset": "data/dataset.jsonl",
+  "rounds": 3,
+  "seed": 42,
+  "require_consistency": true,
+  "conditions": [
+    {"id": "C0", "name": "Baseline (nothing added)"},
+    {"id": "C1", "name": "+ first change"},
+    {"id": "C2", "name": "+ second change"}
+  ],
+  "figures": {
+    "motivation": "docs/motivation.svg",
+    "architecture": "docs/architecture.svg"
+  }
+}
