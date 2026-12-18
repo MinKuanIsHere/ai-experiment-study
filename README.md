@@ -10,6 +10,8 @@ The agent reads [SKILL.md](SKILL.md); this README is for people.
 
 ## What it does
 
+![ai-experiment-study workflow: 12 phases from intake to close-out, with six approval gates](docs/workflow.svg)
+
 | Step | Output | You approve? |
 |---|---|---|
 | Intake: question, data size, time budget, system under test | `RESEARCH_LOG.md` | ✅ Gate A |
@@ -56,6 +58,7 @@ references/
   methodology.md         task types, ablation design, metrics, statistics, error analysis
   report.md              report structure, abstract recipe, scope wording, figures, translation
   publishing.md          pre-commit scan, LICENSE / CITATION, GitHub Pages, repo metadata
+docs/workflow.svg        workflow figure shown in this README
 templates/               copy-ready project skeleton (cp -r templates/. <project>/)
   README.md  RESEARCH_LOG.md  experiment.json  report_i18n.json  error_causes.json
   CITATION.cff  .gitattributes  data/  docs/  scripts/
