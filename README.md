@@ -82,3 +82,7 @@ After changing the templates, run the selftest on a scratch copy:
 ```bash
 tmp=$(mktemp -d) && cp -r templates/. "$tmp"/ && (cd "$tmp" && bash scripts/run_experiment.sh --selftest-only)
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
