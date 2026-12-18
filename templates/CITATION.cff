@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this experiment, please cite it as below."
-title: "<Title of the study>"
+title: "[TODO: title of the study]"
 type: software
 authors:
-  - alias: "<GitHub handle>"
-repository-code: "https://github.com/<handle>/<repo>"
-url: "https://<handle>.github.io/<repo>/"
+  - alias: "[TODO: GitHub handle]"
+repository-code: "https://github.com/[TODO-handle]/[TODO-repo]"
+url: "https://[TODO-handle].github.io/[TODO-repo]/"
 license: MIT
-date-released: "<YYYY-MM-DD>"
+date-released: "2000-01-01"
 keywords:
-  - "<keyword>"
+  - "[TODO: keyword]"
   - ablation-study
 abstract: >-
-  <One-paragraph abstract copied from the README.>
+  [TODO: one-paragraph abstract copied from the README.]

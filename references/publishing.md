@@ -1,7 +1,9 @@
 # Publishing reference (only after Gate F)
 
 Ask the user before each outward step: creating the repo, pushing, enabling GitHub Pages,
-changing repo description / topics.
+changing repo description / topics. Ask whether the repo is public or private
+(`gh repo create <name> --private` or `--public`); GitHub Pages on a private repo needs a paid plan.
+Replace the `[TODO]` values and the placeholder `date-released` in `CITATION.cff`.
 
 ## Before the first commit
 

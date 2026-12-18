@@ -1,4 +1,4 @@
-# <Title: Does <mechanism> reduce <risk> in <system>?>
+# [TODO: Does (mechanism) reduce (risk) in (system)?]
 
 <!-- English is the primary README. Add README.zh-TW.md only after Gate E, and link both ways. -->
 
@@ -9,12 +9,12 @@
 
 ## Abstract
 
-<Gate D. Context → gap → what was tested (conditions, n, rounds) → main numbers with 95% CIs and
-McNemar p → cost → main limitation → implication. 150-250 words.>
+[TODO for Gate D: context → gap → what was tested (conditions, n, rounds) → main numbers with 95% CIs
+and McNemar p → cost → main limitation → implication. 150-250 words.]
 
 ## 1. Motivation
 
-<The risk, who it affects, why it matters.>
+[TODO: the risk, who it affects, why it matters.]
 
 ![Motivation](docs/motivation.svg)
 
@@ -28,45 +28,45 @@ McNemar p → cost → main limitation → implication. 150-250 words.>
 
 | Evaluated | Not evaluated |
 |---|---|
-| <exactly what was built and tested> | <related things a reader might assume were tested> |
+| [TODO: exactly what was built and tested] | [TODO: related things a reader might assume were tested] |
 
 ## 3. Research questions
 
 | RQ | Question | Metric |
 |---|---|---|
-| RQ1 | <...> | <recall / success rate> |
-| RQ2 | <...> | <FPR> |
-| RQ3 | <cost?> | <p50 latency> |
+| RQ1 | [TODO] | [recall / success rate] |
+| RQ2 | [TODO] | [false positive rate] |
+| RQ3 | [TODO: cost?] | [p50 latency] |
 
 ## 4. Experimental design
 
 | Condition | Adds | Hypothesis |
 |---|---|---|
-| C0 | nothing (baseline) | <...> |
-| C1 | <one change> | <...> |
-| C2 | <one more change> | <...> |
+| C0 | nothing (baseline) | [TODO] |
+| C1 | [TODO: one change] | [TODO] |
+| C2 | [TODO: one more change] | [TODO] |
 
-- Rounds: <3> · seed: <42> · system under test: <real model / mock, version>
-- Validity gates: <complete, consistent, baseline_inert, study-specific ones>
+- Rounds: [3] · seed: [42] · system under test: [TODO: real model / mock, version]
+- Validity gates: complete, consistent, baseline_inert, [TODO: study-specific gates]
 
 ### Expected results (written before running)
 
-<Your predictions per condition. Keep this section unchanged after the run; compare in Results.>
+[TODO: predictions per condition. Keep this section unchanged after the run; compare in Results.]
 
 ## 5. Dataset card
 
 | Field | Value |
 |---|---|
-| Origin | <e.g. LLM-assisted generation, reviewed and labeled by the author> |
-| Size | <n samples; per category and language> |
-| Labels | <rule for expected = 1 / 0> |
-| Split | <dev / holdout> |
+| Origin | [TODO: e.g. LLM-assisted generation, reviewed and labeled by the author] |
+| Size | [TODO: n samples; per category and language] |
+| Labels | [TODO: rule for expected = 1 / 0] |
+| Split | [TODO: dev / holdout] |
 | Personal data | All names, phone numbers and IDs are fictional. Fake secrets are assembled by string concatenation in code. |
-| Known biases | <...> |
+| Known biases | [TODO] |
 
 ## 6. Metrics and how to read them
 
-<What each metric means for this question; why CIs are wide at this n; precision vs share of positives.>
+[TODO: what each metric means for this question; why CIs are wide at this n; precision vs share of positives.]
 
 ## 7. How to reproduce
 
@@ -75,20 +75,20 @@ bash scripts/run_experiment.sh --selftest-only   # offline pipeline check
 bash scripts/run_experiment.sh                   # full study + report
 ```
 
-Requirements: <Python 3.10+, Docker, API key in .env ...>
+Requirements: [TODO: Python 3.10+, Docker, API key in .env ...]
 
 ## 8. Results
 
-<Copy the main table from results/summary.md; compare with expected results.>
+[TODO: main table from results/summary.md; compare with the expected results.]
 
 ## 9. Error analysis and improvements
 
-<Why not 100%: grouped causes. How to improve: one fix per group, validated on holdout.>
+[TODO: why not 100% (grouped causes); how to improve (one fix per group, validated on holdout).]
 
 ## 10. Limitations
 
 - Small n: wide confidence intervals.
-- <...>
+- [TODO]
 
 ## Citation
 
@@ -96,9 +96,9 @@ See [CITATION.cff](CITATION.cff).
 
 ## References
 
-1. <Framework, version, URL>
-2. <Literature>
+1. [TODO: framework, version, URL]
+2. [TODO: literature]
 
 ## License
 
-<License chosen by the author>
+[TODO: license chosen by the author]
